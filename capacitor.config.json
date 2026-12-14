@@ -1,0 +1,21 @@
+{
+    "appId": "shop.hocmining.app",
+    "appName": "Prestige",
+    "webDir": "public",
+    "server": {
+        "url": "https://hocmining.shop",
+        "cleartext": false,
+        "allowNavigation": [
+            "hocmining.shop",
+            "*.hocmining.shop"
+        ]
+    },
+    "plugins": {
+        "SplashScreen": {
+            "launchShowDuration": 2000,
+            "backgroundColor": "#070713",
+            "showSpinner": false
+        }
+    },
+    "windowsAndroidStudioPath": "C:\\Program Files\\Android\\Android Studio\\bin\\studio64.exe"
+}
